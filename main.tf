@@ -10,7 +10,7 @@ terraform {
 } 
 
 # This resource will destroy (potentially immediately) after null_resource.next
-resource "null_resource" "previous" {}
+resource "null_resource" "previous12" {}
 
 resource "time_sleep" "wait_5_seconds" {
   depends_on = [null_resource.previous]
